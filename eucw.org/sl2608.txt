@@ -1,0 +1,62 @@
+Snakes & Ladders, Edition 2016
+
+Results for the second month of the second semester of 2026
+
+Received were 32 logs containing 1196 valid QSOs into 269 locator squares.
+
+Among these squares, we had 100 candidate ladders (each with 1 QSO
+only) from which the following 20 were randomly selected as ladders:
+
+     IN78 IN82 IN89 IP62 JM75 JN08 JO41 JO46 JO48 JO58
+     JP66 KM37 KN02 KN05 KO40 KO74 KP12 KP33 LO89 MO09
+     
+Furthermore we had 70 candidate snakes (each with more than 5 QSOs), of which
+the following 7 were randomly selected as snakes:
+
+     JN55 JN58 JO50 JO53 JO57 KN04 KO33 
+
+This leads to the following scores:
+
+Call, Name       Total score|      1|      2|      3|      4|      5|      6|
+============================|=======|=======|=======|=======|=======|=======|
+DJ6UX, Eddi              823|    436|    387|
+DL0MUR, Martin           264|    197|     67|
+DL1DHM, Hanns             88|     36|     52|
+DL1DXL, Lothar           206|    105|    101|
+DL1GBZ, Martin           404|    103|    301|
+DL1HBL, Claus             66|     26|     40|
+DL3GJ, Greg                3|      0|      3|
+F4GOU, Tom               539|    252|    287|
+F5LKK, Serge              35|     24|     11|
+F5NSO, Francois           86|     50|     36|
+F5POJ, Philippe          717|    279|    438|
+F8EHJ, Herve              81|     27|     54|
+G0DJA, David              11|     11|      0|
+G0UBE, John               18|     16|      2|
+G3PCL, Michael             4|      4|      0|
+G3XVL, Chris               1|      0|      1|
+G4KKU, Andy               53|     33|     20|
+I2CZQ, Peter             235|     86|    149|
+I3JUK, Giuseppe           87|     87|      0|
+I5ECW, Vanni              39|     14|     25|
+IK1WNO, Enrico            52|     15|     37|
+IK5WOB, Fabrizio          46|     14|     32|
+IN3FHE, Helga             11|      4|      7|
+IU2KBN, Paolo             70|     25|     45|
+IZ2FME, Michele           91|     27|     64|
+IZ5BBS, Renato           293|    161|    132|
+IZ5JLW, Lele              43|     30|     13|
+IZ7EBY, Tony              94|      0|     94|
+M0KTZ, Enzo              100|      0|    100|
+M5ABN, Pete               49|     33|     16|
+MM0UMH, Les               45|     28|     17|
+OH7QR, Erkki              62|     27|     35|
+OK2BMA, Pavel             18|      6|     12|
+PA7RA, Rien              203|    105|     98|
+PG4I, Joop                81|     36|     45|
+============================|=======|=======|=======|=======|=======|=======|
+
+Thanks for participating, good luck and hopefully I'll see you back next month.
+
+vy73,
+DM4RW mgr S&L

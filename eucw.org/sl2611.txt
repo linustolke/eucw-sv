@@ -1,0 +1,66 @@
+Snakes & Ladders, Edition 2016
+
+Results for the fifth month of the second semester of 2026
+
+Received were 31 logs containing 1084 valid QSOs into 246 locator squares.
+
+Among these squares, we had 89 candidate ladders (each with 1 QSO
+only) from which the following 17 were randomly selected as ladders:
+
+     IL18 IO75 JN03 JN13 JN34 JN40 JN56 JN91 JO54 KM37
+     KN05 KN33 KN88 KN95 KO29 LN36 MO09 
+
+Furthermore we had 62 candidate snakes (each with more than 5 QSOs), of which
+the following 6 were randomly selected as snakes:
+
+     JN48 JN52 JO11 JO57 JO60 JO89 
+
+This leads to the following scores:
+
+Call, Name       Total score|      1|      2|      3|      4|      5|      6|
+============================|=======|=======|=======|=======|=======|=======|
+DJ6UX, Eddi             1840|    436|    387|    342|    381|    294|
+DL0MUR, Martin           594|    197|     67|      0|    330|      0|
+DL1DHM, Hanns            193|     36|     52|     30|     49|     26|
+DL1DXL, Lothar           355|    105|    101|     51|      0|     98|
+DL1GBZ, Martin           942|    103|    301|    230|    158|    150|
+DL1HBL, Claus             81|     26|     40|      2|     10|      3|
+DL3GJ, Greg                8|      0|      3|      3|      1|      1|
+DM4RW, Robert             18|      0|      0|      9|      3|      6|
+F4GOU, Tom              1158|    252|    287|    197|    297|    125|
+F5IYJ, Philippe           46|      0|      0|     10|     28|      8|
+F5LKK, Serge              44|     24|     11|      0|      3|      6|
+F5NSO, Francois          180|     50|     36|     16|     30|     48|
+F5POJ, Philippe         1533|    279|    438|    334|    248|    234|
+F8EHJ, Herve             169|     27|     54|     24|     30|     34|
+G0DJA, David             297|     11|      0|      2|     96|    188|
+G0UBE, John              106|     16|      2|      8|     12|     68|
+G3PCL, Michael            11|      4|      0|      2|      2|      3|
+G3XVL, Chris              11|      0|      1|      0|      8|      2|
+G4KKU, Andy              124|     33|     20|     33|     38|      0|
+I0YQX, Italo               4|      0|      0|      3|      1|      0|
+I2CZQ, Peter            1923|     86|    149|    193|    657|    838|
+I3JUK, Giuseppe          239|     87|      0|    100|     52|      0|
+I5ECW, Vanni              98|     14|     25|     17|     18|     24|
+IK1WNO, Enrico           127|     15|     37|     30|     25|     20|
+IK5WOB, Fabrizio         231|     14|     32|     57|     48|     80|
+IN3FHE, Helga             29|      4|      7|      4|     13|      1|
+IU2KBN, Paolo            274|     25|     45|    111|     86|      7|
+IW2JJS, Giorgio           17|      0|      0|      0|      8|      9|
+IZ2FME, Michele          154|     27|     64|     23|     40|      0|
+IZ5BBS, Renato           783|    161|    132|    148|    183|    159|
+IZ5JLW, Lele              92|     30|     13|     33|      6|     10|
+IZ7EBY, Tony             241|      0|     94|     72|     41|     34|
+M0KTZ, Enzo              192|      0|    100|     92|      0|      0|
+M5ABN, Pete              116|     33|     16|     23|     18|     26|
+MM0UMH, Les              163|     28|     17|     52|     38|     28|
+OH7QR, Erkki              89|     27|     35|     27|      0|      0|
+OK2BMA, Pavel             46|      6|     12|     13|      4|     11|
+PA7RA, Rien              595|    105|     98|    117|    137|    138|
+PG4I, Joop               131|     36|     45|     15|     35|      0|
+============================|=======|=======|=======|=======|=======|=======|
+
+Thanks for participating, good luck and hopefully I'll see you back next month.
+
+vy73,
+DM4RW mgr S&L
